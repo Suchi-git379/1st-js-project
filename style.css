@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(236, 179, 179);
+    color: #fff;
+}
+#warpper{
+    text-align: center;
+}
+h1{
+    color: rgb(65, 18, 18);
+}
+p{
+    color: rgb(122, 53, 51);
+    font-size: 20px;
+}
+label{
+    font-size: 60px;
+    color: rgb(73, 25, 23);
+}
+#guessField{
+    background-color: bisque;
+    font-size: 20px;
+}
+#subt{
+    background-color: rgb(109, 16, 3);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
